@@ -1,0 +1,14 @@
+//SERVER(WS)
+wss.on("connection", (ws) => {
+    ws.on("message", (data)=> {})
+    ws.on("error", (err)=> {})
+    ws.on("close", () => {})
+})
+
+//CLIENT (Browser)
+const socket = newWebSocket("ws://...");
+socket.onopen = () => {}
+socket.onmessage = (event) => {}
+socket.onerror =() => {}
+socket.onclose = () => {}
+
